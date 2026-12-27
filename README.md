@@ -1,6 +1,6 @@
 # EMPIRIC
 
-A minimalist 30-day habit pyramid PWA.
+A minimalist habit-building PWA with two challenge shapes: the original 30-day Pyramid and Build & Hold.
 
 ## Deploy to GitHub Pages
 
@@ -11,7 +11,7 @@ A minimalist 30-day habit pyramid PWA.
 
 ## Rules
 
-The challenge starts with two habits: Habit 1 is answered on Day 1, and Habit 2 becomes active on Day 2. Each following day adds one new habit for the next day. Unanswered check-ins are recorded as No at the next 4 AM local-time boundary. Past days cannot be edited. The 30-day pyramid contains 465 blocks.
+The original Pyramid starts with two habits: Habit 1 is answered on Day 1, and Habit 2 becomes active on Day 2. Each following day adds one new habit for the next day. Build & Hold starts with one habit on Day 1, introduces another every other day (Days 3, 5, 7, ...), then holds the selected maximum for 10 additional days beginning the day after the final habit is introduced. The maximum is selectable from 3 to 20 (default 5). Unanswered check-ins are recorded as No at the next 4 AM local-time boundary. Past days cannot be edited. The original 30-day Pyramid contains 465 blocks.
 
 ## Storage
 
@@ -28,3 +28,11 @@ Refined forest-green palette, SOLO LEVELING branding, animated interactions, and
 ## Version 1.2
 
 Home fits the viewport, pending check-in badge, selectable list/swipe check-in, optional bottom-up pyramid build, cascaded screen entrances, and isolated demo presets with next-day simulation. Debug data uses a separate localStorage key.
+
+
+## Challenge shapes
+
+- **Pyramid:** the original 30-day progression, unchanged.
+- **Build & Hold:** start with one habit on Day 1; add one every other day until the chosen maximum (3–20, default 5), then maintain the full set for 10 further days. For example, a five-habit challenge introduces habits on Days 1, 3, 5, 7 and 9, then holds all five from Days 10–19.
+
+Challenge type and maximum habit count are included in JSON backups. Older backups remain compatible and are treated as Pyramid challenges.
